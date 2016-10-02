@@ -13,3 +13,31 @@ People who want to get more women into computing, who want to know whether recru
 
 * **Has the situation improved any?**  
     Present historical data to contextualize the current demographics. (Tie this in with policy timeline?)
+
+# What Information Do I Need?
+## Data/Methods
+* {Undergrad ᛭ Master's ᛭ PhD} enrollment in {CS ᛭ IS ᛭ related?} programs by gender
+* Employment in technical fields by gender
+* Would be nice: Job roles by gender (design/development, etc.)
+
+### Methodology: Data Gathering
+* What counts as a “technical field” in education? In employment statistics?
+* What data sets do researchers use? Same as all the static infographic-makers?
+* (How) Can I get access to role data?
+
+### Potential Data Sources
+* [CRA's Taulbee Survey](http://cra.org/resources/taulbee-survey/): graduate degrees/enrollment in computer science, computer engineering, and information programs by gender/ethnicity
+
+## For Lit Review
+### Academic
+* What aspects of gender and technology have been rigorously studied?
+** How badly underrepresented are women in tech? How does this differ across the pipeline? Why?
+** What interventions attract women and keep them from dropping out/changing careers?
+* What have researchers *not* covered, or what is there no consensus about?
+
+### Visualization
+* Why is visualization an appropriate technique for a social impact project? 
+* What kinds of visual encoding work well for the types of data I'm using and for the tasks I want to support?
+** Fast, accurate perception for overview tasks
+** Presenting temporal data
+** Interaction in visualizations
