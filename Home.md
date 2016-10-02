@@ -41,3 +41,8 @@ People who want to get more women into computing, who want to know whether recru
  * Fast, accurate perception for overview tasks  
  * Presenting temporal data
  * Interaction in visualizations
+
+### Media Coverage
+* How do news sources describe the gender gap? Do they point to the same problems as academic work?
+* What (or whose) proposed interventions get coverage? How much follow-up is there?
+* How much crosses over from tech media to general?
