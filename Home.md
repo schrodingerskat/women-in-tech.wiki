@@ -30,14 +30,14 @@ People who want to get more women into computing, who want to know whether recru
 
 ## For Lit Review
 ### Academic
-* What aspects of gender and technology have been rigorously studied?
-** How badly underrepresented are women in tech? How does this differ across the pipeline? Why?
-** What interventions attract women and keep them from dropping out/changing careers?
+* What aspects of gender and technology have been rigorously studied?  
+ * How badly underrepresented are women in tech? How does this differ across the pipeline? Why?  
+ * What interventions attract women and keep them from dropping out/changing careers?
 * What have researchers *not* covered, or what is there no consensus about?
 
 ### Visualization
 * Why is visualization an appropriate technique for a social impact project? 
-* What kinds of visual encoding work well for the types of data I'm using and for the tasks I want to support?
-** Fast, accurate perception for overview tasks
-** Presenting temporal data
-** Interaction in visualizations
+* What kinds of visual encoding work well for the types of data I'm using and for the tasks I want to support?  
+ * Fast, accurate perception for overview tasks  
+ * Presenting temporal data
+ * Interaction in visualizations
