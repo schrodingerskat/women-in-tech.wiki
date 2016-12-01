@@ -28,5 +28,8 @@ Scholars have been investigating the roles and representations of women in compu
 ### Visual Communication
 
 ### Visual Storytelling as Activism
+* Health Maps: London cholera, Flint lead
+* Sustainability: Printer monitors
+* Personal Habits: Fitbit/similar?
 
 ### Interacting with Visualizations
